@@ -1,6 +1,6 @@
+## **`VkClientService.php`**
 **`VkClientService`** является основным сервисом для взаимодействия с VK API. Он использует **`AccountRepository`** для получения токенов доступа и других данных, связанных с аккаунтами. Давайте разберем его основные методы и их функциональность.
 
-# **`VkClientService.php`**
 ```php
 public function __construct(AccountRepositoryInterface $accountRepository)
 {
@@ -26,7 +26,7 @@ public function __construct(AccountRepositoryInterface $accountRepository)
 * **`HttpClient`**: Настраивается с базовым URI, таймаутом, отключенными ошибками HTTP и заголовками для русского языка.
 * **`setDefaultToken`**: Устанавливает токен по умолчанию для VK API.
 
-## **Метод `request`**
+### **Метод `request`**
 ```php
 public function request($method, $parameters = [], $token = null)
 {
@@ -41,7 +41,7 @@ public function request($method, $parameters = [], $token = null)
 * **`$parameters`**: Параметры запроса.
 * **`$token`**: Токен доступа, который может быть передан для использования в запросе.
 
-## **Метод `getAccessTokenByAccountID`**
+### **Метод `getAccessTokenByAccountID`**
 ```php
 public function getAccessTokenByAccountID($account_id)
 {
